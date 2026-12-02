@@ -12,14 +12,10 @@ class Solution:
             prev=prev.next
             count+=1
         left_side=prev.next
-        move=right-left
         end=left_side
-        for i in range(move):
-            
-            end=end.next
-        after=end.next
         previous=None
         temp=left_side
+        move=right-left
         counter=0
         while counter!=move+1:
             front=temp.next
@@ -28,5 +24,5 @@ class Solution:
             temp=front
             counter+=1
         prev.next=previous 
-        left_side.next=after
+        left_side.next=temp
         return dummy.next
