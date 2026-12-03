@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0874-backspace-string-compare](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0874-backspace-string-compare) |
 | [0908-middle-of-the-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0908-middle-of-the-linked-list) |
 | [2216-delete-the-middle-node-of-a-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/2216-delete-the-middle-node-of-a-linked-list) |
+| [2236-maximum-twin-sum-of-a-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/2236-maximum-twin-sum-of-a-linked-list) |
 | [2551-apply-operations-to-an-array](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/2551-apply-operations-to-an-array) |
 | [2572-append-characters-to-string-to-make-subsequence](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/2572-append-characters-to-string-to-make-subsequence) |
 ## Sorting
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0234-palindrome-linked-list) |
 | [0874-backspace-string-compare](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0874-backspace-string-compare) |
+| [2236-maximum-twin-sum-of-a-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/2236-maximum-twin-sum-of-a-linked-list) |
 ## Linked List
 |  |
 | ------- |
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0838-design-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0838-design-linked-list) |
 | [0908-middle-of-the-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0908-middle-of-the-linked-list) |
 | [2216-delete-the-middle-node-of-a-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/2216-delete-the-middle-node-of-a-linked-list) |
+| [2236-maximum-twin-sum-of-a-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/2236-maximum-twin-sum-of-a-linked-list) |
 ## Design
 |  |
 | ------- |
