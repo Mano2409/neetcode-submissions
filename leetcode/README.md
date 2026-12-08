@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0009-palindrome-number) |
+| [0050-powx-n](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0069-sqrtx) |
 | [1013-fibonacci-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1013-fibonacci-number) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0025-reverse-nodes-in-k-group) |
+| [0050-powx-n](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0234-palindrome-linked-list) |
 | [1013-fibonacci-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1013-fibonacci-number) |
