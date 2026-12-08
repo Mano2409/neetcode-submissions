@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0069-sqrtx) |
+| [1013-fibonacci-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1013-fibonacci-number) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
 ## Newton's Method
 |  |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0410-split-array-largest-sum) |
+| [1013-fibonacci-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1013-fibonacci-number) |
 ## Greedy
 |  |
 | ------- |
@@ -160,9 +162,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0025-reverse-nodes-in-k-group) |
 | [0206-reverse-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0234-palindrome-linked-list) |
+| [1013-fibonacci-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1013-fibonacci-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0142-linked-list-cycle-ii) |
+## Memoization
+|  |
+| ------- |
+| [1013-fibonacci-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1013-fibonacci-number) |
 <!---LeetCode Topics End-->
