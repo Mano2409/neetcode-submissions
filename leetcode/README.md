@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0023-merge-k-sorted-lists) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0240-search-a-2d-matrix-ii) |
 ## Hash Table
 |  |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0061-rotate-list) |
@@ -174,4 +176,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1013-fibonacci-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1013-fibonacci-number) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
