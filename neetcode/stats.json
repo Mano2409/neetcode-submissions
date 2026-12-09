@@ -1,8 +1,8 @@
 {
   "neetcode": {
     "easy": 8,
-    "hard": 3,
-    "medium": 12,
+    "hard": 4,
+    "medium": 10,
     "shas": {
       "add-two-numbers": {
         "date": "2026-09-19T06:13:18.664Z",
@@ -64,10 +64,6 @@
         "date": "2026-09-19T08:09:42.997Z",
         "difficulty": "Easy"
       },
-      "reverse-linked-list-ii": {
-        "date": "2026-12-02T21:36:36.358Z",
-        "difficulty": "Medium"
-      },
       "search-2d-matrix": {
         "date": "2026-09-09T12:33:17.016Z",
         "difficulty": "Medium"
@@ -92,11 +88,11 @@
         "date": "2026-09-19T08:04:35.163Z",
         "difficulty": "Medium"
       },
-      "pow-x-n": {
-        "difficulty": "Medium",
-        "date": "2026-12-08T15:38:39.574Z"
+      "merge-k-sorted-linked-lists": {
+        "difficulty": "Hard",
+        "date": "2026-12-09T17:29:30.874Z"
       }
     },
-    "solved": 23
+    "solved": 22
   }
 }
