@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0069-sqrtx) |
+| [0445-add-two-numbers-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0445-add-two-numbers-ii) |
 | [1013-fibonacci-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1013-fibonacci-number) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
 ## Newton's Method
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0234-palindrome-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0445-add-two-numbers-ii) |
 | [0874-backspace-string-compare](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0874-backspace-string-compare) |
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/2236-maximum-twin-sum-of-a-linked-list) |
 ## Linked List
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0328-odd-even-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0445-add-two-numbers-ii) |
 | [0838-design-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0838-design-linked-list) |
 | [0908-middle-of-the-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0908-middle-of-the-linked-list) |
 | [2216-delete-the-middle-node-of-a-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/2216-delete-the-middle-node-of-a-linked-list) |
