@@ -5,31 +5,24 @@ class Node:
         self.next = None
 '''
 class Solution:
-    def reverse(self,head):
-        temp=head
-        prev=None
-        while temp is not None:
-            front=temp.next
-            temp.next=prev
-            prev=temp
-            temp=front
-        return prev
-        
     def addOne(self,head):
         # code here
-        head=self.reverse(head)
-        carry=1
         temp=head
-        last=None
-        while temp is not None:
-            total=temp.data+carry
-            temp.data=total%10
-            carry=total//10
-            if carry==0:
-                break
-            last=temp
-            temp=temp.next
-        if  carry==1:
-            last.next=Node(1)
-        return self.reverse(head)
+        head,carry=self.add(temp,0)
+        if carry!=0:
+            front=Node(carry)
+            front.next=head
+            head=front
+        return head
+    def add(self,a,b):
+        if a is None :
+            return None,1 
+        last,carry=self.add(a.next,0)
+        total=a.data+carry
+        new=Node(total%10)
+        new.next=last
+      
+        carry=total//10
+        return new,carry
+        
         
