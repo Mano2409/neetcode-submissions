@@ -1,11 +1,11 @@
-<h2><a href="https://neetcode.io/problems/implement-stack-using-queues/question?list=allNC" target="_blank" rel="noopener noreferrer">Implement Stack Using Queues</a></h2>
+<h2><a href="https://neetcode.io/problems/implement-stack-using-queues/history?list=allNC&submissionIndex=0" target="_blank" rel="noopener noreferrer">Implement Stack Using Queues</a></h2>
 
 | | |
 |---|---|
 | **Difficulty** | Easy |
 | **Language** | Python |
 | **Verdict** | ✅ Accepted |
-| **Problem Link** | [NeetCode](https://neetcode.io/problems/implement-stack-using-queues/question?list=allNC) |
+| **Problem Link** | [NeetCode](https://neetcode.io/problems/implement-stack-using-queues/history?list=allNC&submissionIndex=0) |
 
 ## Topics
 `Easy` `Stack Design Queue` `Stack` `Design` `Queue`
