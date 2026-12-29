@@ -1,6 +1,6 @@
 {
   "neetcode": {
-    "easy": 9,
+    "easy": 10,
     "hard": 3,
     "medium": 12,
     "shas": {
@@ -35,6 +35,10 @@
       "first-missing-positive": {
         "date": "2026-09-14T21:30:52.263Z",
         "difficulty": "Hard"
+      },
+      "implement-stack-using-queues": {
+        "date": "2026-12-29T09:13:45.965Z",
+        "difficulty": "Easy"
       },
       "intersection-of-two-linked-lists": {
         "date": "2026-09-20T13:07:13.548Z",
@@ -96,11 +100,11 @@
         "date": "2026-09-19T08:04:35.163Z",
         "difficulty": "Medium"
       },
-      "implement-stack-using-queues": {
+      "validate-parentheses": {
         "difficulty": "Easy",
-        "date": "2026-12-29T09:13:45.965Z"
+        "date": "2026-12-29T17:19:47.830Z"
       }
     },
-    "solved": 24
+    "solved": 25
   }
 }
