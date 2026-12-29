@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0020-valid-parentheses) |
 | [0874-backspace-string-compare](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0874-backspace-string-compare) |
 | [1524-string-matching-in-an-array](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1524-string-matching-in-an-array) |
 | [2572-append-characters-to-string-to-make-subsequence](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/2572-append-characters-to-string-to-make-subsequence) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0234-palindrome-linked-list) |
@@ -207,4 +209,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0232-implement-queue-using-stacks) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
