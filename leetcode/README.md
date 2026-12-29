@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0445-add-two-numbers-ii) |
 | [0874-backspace-string-compare](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0874-backspace-string-compare) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0146-lru-cache) |
+| [0225-implement-stack-using-queues](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0225-implement-stack-using-queues) |
 | [0838-design-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0838-design-linked-list) |
 ## Quicksort
 |  |
@@ -198,4 +200,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0146-lru-cache) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
