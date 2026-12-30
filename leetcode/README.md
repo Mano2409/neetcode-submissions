@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0319-bulb-switcher) |
 | [0445-add-two-numbers-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0445-add-two-numbers-ii) |
 | [1013-fibonacci-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1013-fibonacci-number) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
@@ -220,4 +221,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2163-kth-distinct-string-in-an-array](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
