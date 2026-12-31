@@ -1,0 +1,19 @@
+class Solution:
+    def isBalanced(self, s):
+        stack = []
+
+        for char in s:
+            if char in "([{":
+                stack.append(char)
+
+            elif stack and (
+                (char == ")" and stack[-1] == "(") or
+                (char == "]" and stack[-1] == "[") or
+                (char == "}" and stack[-1] == "{")
+            ):
+                stack.pop()
+
+            else:
+                return False
+
+        return len(stack) == 0
