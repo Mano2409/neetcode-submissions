@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [1335-maximum-candies-allocated-to-k-children](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1335-maximum-candies-allocated-to-k-children) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0445-add-two-numbers-ii) |
 | [0496-next-greater-element-i](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0503-next-greater-element-ii) |
 | [0874-backspace-string-compare](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0874-backspace-string-compare) |
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/2236-maximum-twin-sum-of-a-linked-list) |
 ## Linked List
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0503-next-greater-element-ii) |
 ## Graph Theory
 |  |
 | ------- |
