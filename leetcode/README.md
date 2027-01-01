@@ -232,4 +232,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0496-next-greater-element-i) |
+## Graph Theory
+|  |
+| ------- |
+| [1916-find-center-of-star-graph](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1916-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
