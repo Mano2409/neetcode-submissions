@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0560-subarray-sum-equals-k) |
 | [0735-asteroid-collision](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0739-daily-temperatures) |
 | [1335-maximum-candies-allocated-to-k-children](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1335-maximum-candies-allocated-to-k-children) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
 | [1524-string-matching-in-an-array](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/1524-string-matching-in-an-array) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0735-asteroid-collision) |
+| [0739-daily-temperatures](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0739-daily-temperatures) |
 | [0874-backspace-string-compare](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0874-backspace-string-compare) |
 | [2236-maximum-twin-sum-of-a-linked-list](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/2236-maximum-twin-sum-of-a-linked-list) |
 ## Linked List
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/Mano2409/neetcode-submissions/tree/master/LeetCode/0739-daily-temperatures) |
 ## Graph Theory
 |  |
 | ------- |
