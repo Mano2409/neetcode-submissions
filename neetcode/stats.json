@@ -2,7 +2,7 @@
   "neetcode": {
     "easy": 10,
     "hard": 3,
-    "medium": 12,
+    "medium": 13,
     "shas": {
       "add-two-numbers": {
         "date": "2026-09-19T06:13:18.664Z",
@@ -101,10 +101,14 @@
         "difficulty": "Medium"
       },
       "validate-parentheses": {
-        "difficulty": "Easy",
-        "date": "2026-12-29T17:19:47.830Z"
+        "date": "2026-12-29T17:19:47.830Z",
+        "difficulty": "Easy"
+      },
+      "asteroid-collision": {
+        "difficulty": "Medium",
+        "date": "2027-01-02T08:21:17.592Z"
       }
     },
-    "solved": 25
+    "solved": 26
   }
 }
